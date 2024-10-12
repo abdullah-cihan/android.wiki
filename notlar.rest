@@ -1,0 +1,4 @@
+ fun kaydet(view: View)
+    {
+
+    }
